@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SHAQ WiFi Toolkit</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>SHAQ WiFi Toolkit</h1>
+    <p>Your personal Wi-Fi assistant</p>
+</header>
+
+<main>
+
+    <section class="status">
+        <h2>Connection Status</h2>
+
+        <h3 id="connection" class="online">
+            Checking...
+        </h3>
+
+        <p id="network">
+            Checking network availability...
+        </p>
+
+        <button onclick="checkConnection()">
+            Refresh Connection
+        </button>
+    </section>
+
+    <h2 class="section-title">Main Features</h2>
+
+    <div class="grid">
+
+        <div class="card" onclick="analyzeWifi()">
+            <div class="emoji">📡</div>
+            <h3>Wi-Fi Analyzer</h3>
+            <p>View network information.</p>
+        </div>
+
+        <div class="card" onclick="recoverWifi()">
+            <div class="emoji">🔑</div>
+            <h3>Password Recovery</h3>
+            <p>Recover access to your saved network.</p>
+        </div>
+
+        <div class="card" onclick="securityCheck()">
+            <div class="emoji">🛡️</div>
+            <h3>Security Checker</h3>
+            <p>Learn how to secure your Wi-Fi.</p>
+        </div>
+
+        <div class="card" onclick="networkInfo()">
+            <div class="emoji">🌐</div>
+            <h3>Network Information</h3>
+            <p>View connection details.</p>
+        </div>
+
+    </div>
+
+    <section id="analyzerScreen" class="analyzer"
+             style="display:none;">
+
+        <h2>📡 Wi-Fi Analyzer</h2>
+
+        <p class="muted">
+            Your network connection information
+        </p>
+
+        <div class="status">
+
+            <h3>Internet Status</h3>
+            <p id="internetStatus">Checking...</p>
+
+            <h3>Connection Technology</h3>
+            <p id="connectionType">Checking...</p>
+
+            <h3>Estimated Download Speed</h3>
+            <p id="downloadSpeed">Checking...</p>
+
+            <h3>Network Response Time</h3>
+            <p id="responseTime">Checking...</p>
+
+            <button onclick="refreshAnalyzer()">
+                Refresh Analysis
+            </button>
+
+            <button onclick="closeAnalyzer()"
+                    class="secondary">
+                Back to Dashboard
+            </button>
+
+        </div>
+
+        <p class="muted">
+            Browser-reported estimates only.
+            Native Wi-Fi scanning will be added later.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    SHAQ WRLD © 2026<br>
+    SHAQ WiFi Toolkit v1.0
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+  </html>
+  
